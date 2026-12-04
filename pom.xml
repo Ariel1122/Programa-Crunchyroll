@@ -1,0 +1,65 @@
+<?xml version="1.0" ?>
+
+<!-- configuracion del proyecto maven -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
+    <!-- version del modelo de maven -->
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- identificacion y version del proyecto -->
+    <groupId>ec.edu.ups</groupId>
+    <artifactId>Programa-Crunchyroll</artifactId>
+    <name>Programa Crunchyroll</name>
+    <version>1.0.0</version>
+
+    <!-- propiedades generales del proyecto -->
+    <properties>
+
+        <!-- establece la version de java -->
+        <maven.compiler.release>21</maven.compiler.release>
+
+        <!-- establece la codificacion de caracteres -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+    </properties>
+
+    <!-- dependencias necesarias para el funcionamiento del programa -->
+    <dependencies>
+
+        <!-- hibernate para el mapeo de entidades y la persistencia de datos -->
+        <dependency>
+            <groupId>org.hibernate.orm</groupId>
+            <artifactId>hibernate-core</artifactId>
+            <version>6.6.18.Final</version>
+        </dependency>
+
+        <!-- h2 como motor de base de datos relacional integrado -->
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <version>2.3.232</version>
+        </dependency>
+
+    </dependencies>
+
+    <!-- configuracion de la construccion del proyecto -->
+    <build>
+
+        <!-- complementos utilizados por maven -->
+        <plugins>
+
+            <!-- complemento encargado de compilar el codigo java -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.13.0</version>
+            </plugin>
+
+        </plugins>
+
+    </build>
+
+</project>

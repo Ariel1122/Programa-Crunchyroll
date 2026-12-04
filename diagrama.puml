@@ -1,0 +1,36 @@
+@startuml
+
+class Genero {
+    id : Long
+    nombre : String
+}
+
+class Estudio {
+    id : Long
+    nombre : String
+}
+
+class Serie {
+    id : Long
+    titulo : String
+    anioEstreno : int
+}
+
+class Temporada {
+    id : Long
+    numero : int
+    titulo : String
+}
+
+class Episodio {
+    id : Long
+    numero : int
+    titulo : String
+}
+
+Genero "1" -- "0..*" Serie
+Estudio "1" -- "0..*" Serie
+Serie "1" -- "0..*" Temporada
+Temporada "1" -- "0..*" Episodio
+
+@enduml

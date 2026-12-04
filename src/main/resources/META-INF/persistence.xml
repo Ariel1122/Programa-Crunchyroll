@@ -1,0 +1,47 @@
+<?xml version="1.0" ?>
+
+<!-- configuracion de jakarta persistence -->
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.1">
+
+    <!-- define la unidad de persistencia y el manejo de transacciones -->
+    <persistence-unit name="crunchyrollPU" transaction-type="RESOURCE_LOCAL">
+
+        <!-- establece hibernate como proveedor de jpa -->
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <!-- registro de las cinco entidades del programa -->
+        <class>ec.edu.ups.crunchyroll.modelo.Genero</class>
+        <class>ec.edu.ups.crunchyroll.modelo.Estudio</class>
+        <class>ec.edu.ups.crunchyroll.modelo.Serie</class>
+        <class>ec.edu.ups.crunchyroll.modelo.Temporada</class>
+        <class>ec.edu.ups.crunchyroll.modelo.Episodio</class>
+
+        <!-- propiedades de conexion y persistencia -->
+        <properties>
+
+            <!-- establece el controlador jdbc de h2 -->
+            <property name="jakarta.persistence.jdbc.driver" value="org.h2.Driver"/>
+
+            <!-- configura la base de datos en modo archivo -->
+            <property name="jakarta.persistence.jdbc.url" value="jdbc:h2:file:./crunchyroll"/>
+
+            <!-- establece el usuario de la base de datos -->
+            <property name="jakarta.persistence.jdbc.user" value="sa"/>
+
+            <!-- establece una contrasena vacia para la base de datos local -->
+            <property name="jakarta.persistence.jdbc.password" value=""/>
+
+            <!-- crea o actualiza las tablas conservando los datos existentes -->
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+
+            <!-- muestra las sentencias sql en la consola -->
+            <property name="hibernate.show_sql" value="true"/>
+
+            <!-- mejora la presentacion de las sentencias sql -->
+            <property name="hibernate.format_sql" value="true"/>
+
+        </properties>
+
+    </persistence-unit>
+
+</persistence>
