@@ -1,4 +1,4 @@
-// paquete principal del programa
+
 package ec.edu.ups.crunchyroll;
 
 // importacion de las clases necesarias
